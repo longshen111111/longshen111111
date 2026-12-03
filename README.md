@@ -39,3 +39,15 @@
 - [x] **Module 01**：Agent 执行循环、工具契约防火墙、预算熔断与证据门禁（源码对照 + 从零实现 + 单元测试）
 - [ ] **Module 02**：异步 Run API、事件日志与 SSE 断线游标续传（进行中）
 - [ ] **Next**：状态持久化、Checkpoint 恢复、多 Worker 租约调度与沙箱隔离
+
+---
+
+### 📊 GitHub Activity · 持续提交统计
+
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=longshen111111&background=0d1117&border=30363d&ring=38bdf8&fire=38bdf8&currStreakLabel=e2e8f0&sideLabels=94a3b8&currStreakNum=f8fafc&sideNums=f8fafc&dates=64748b&stroke=30363d&border_radius=8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=longshen111111&background=ffffff&border=e2e8f0&ring=0284c7&fire=0284c7&currStreakLabel=0f172a&sideLabels=475569&currStreakNum=0f172a&sideNums=0f172a&dates=64748b&stroke=e2e8f0&border_radius=8" />
+    <img alt="GitHub Streak Stats" src="https://streak-stats.demolab.com/?user=longshen111111&background=ffffff&border=e2e8f0&ring=0284c7&fire=0284c7&currStreakLabel=0f172a&sideLabels=475569&currStreakNum=0f172a&sideNums=0f172a&dates=64748b&stroke=e2e8f0&border_radius=8" />
+  </picture>
+</p>
