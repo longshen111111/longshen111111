@@ -1,23 +1,29 @@
-# Hi, I'm ssldy 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="ssldy — AI Agent Infrastructure Runtime Console" src="./assets/hero-light.svg" width="100%" />
+  </picture>
+</p>
 
-**Building & dissecting production-grade AI Agent Infrastructure from first principles.**  
-专注于 **AI Agent 基础设施**、**运行时架构** 与 **工程化系统实践**，通过源码剖析与从零实现深入理解现代 Agent 运行机制。
+<br/>
 
----
+### ⚡ Featured Architecture · 核心项目
 
-### 🔭 Focus Areas · 关注方向
-
-- **Agent Runtime & Execution Loop**：确定性执行循环、工具契约防火墙、预算控制与防幻觉门禁
-- **Async Streaming & Durability**：异步 Run 状态机、SSE 断线续传、Checkpoint 持久化与故障恢复
-- **Distributed Scheduling & Sandboxing**：多 Worker 调度、租约与 Fencing 机制、安全沙箱隔离
-
----
-
-### 🚀 Featured Project · 代表项目
-
-| Project | Description | Tech Stack |
+| Project | Focus | Stack |
 | :--- | :--- | :--- |
-| [**agent-infra-from-scratch**](https://github.com/longshen111111/agent-infra-from-scratch) | 从零构建生产级 AI Agent 基础设施：对照主流框架（如 Mastra）源码逐模块拆解、原理可视化与工程级从零实现 | `TypeScript` · `Vitest` · `Node.js` |
+| [**`agent-infra-from-scratch`**](https://github.com/longshen111111/agent-infra-from-scratch) | 从零构建生产级 AI Agent 基础设施：对照主流框架（Mastra）源码逐模块拆解执行循环、异步流、持久化恢复与调度隔离，沉淀原理图、源码流程图与确定性验收测试 | `TypeScript` · `Vitest` · `Node.js` |
+
+---
+
+### 🧩 Runtime Blueprint · 当前演进蓝图
+
+```text
+agent-runtime/
+├─ [✓] Module 01 · Execution Loop & Tool Contract   ── 5 道护栏、预算熔断、证据门禁
+├─ [▶] Module 02 · Async Run API & Event Stream     ── 状态机、单调 seq 日志、SSE 断线续传
+└─ [ ] Next      · Durability, Leases & Sandboxing  ── Checkpoint 恢复、Fencing 租约、沙箱隔离
+```
 
 ---
 
@@ -34,15 +40,7 @@
 
 ---
 
-### 📌 Currently Working On · 当前进度
-
-- [x] **Module 01**：Agent 执行循环、工具契约防火墙、预算熔断与证据门禁（源码对照 + 从零实现 + 单元测试）
-- [ ] **Module 02**：异步 Run API、事件日志与 SSE 断线游标续传（进行中）
-- [ ] **Next**：状态持久化、Checkpoint 恢复、多 Worker 租约调度与沙箱隔离
-
----
-
-### 📊 GitHub Activity · 持续提交统计
+### 📊 Commit Streak · 持续构建记录
 
 <p align="left">
   <picture>
