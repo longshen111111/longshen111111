@@ -40,12 +40,20 @@ agent-runtime/
 
 ---
 
-### 📊 Commit Streak · 持续构建记录
+### 📡 Runtime Telemetry · 持续构建脉搏
 
-<p align="left">
+<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=longshen111111&background=0d1117&border=30363d&ring=38bdf8&fire=38bdf8&currStreakLabel=e2e8f0&sideLabels=94a3b8&currStreakNum=f8fafc&sideNums=f8fafc&dates=64748b&stroke=30363d&border_radius=8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=longshen111111&background=ffffff&border=e2e8f0&ring=0284c7&fire=0284c7&currStreakLabel=0f172a&sideLabels=475569&currStreakNum=0f172a&sideNums=0f172a&dates=64748b&stroke=e2e8f0&border_radius=8" />
-    <img alt="GitHub Streak Stats" src="https://streak-stats.demolab.com/?user=longshen111111&background=ffffff&border=e2e8f0&ring=0284c7&fire=0284c7&currStreakLabel=0f172a&sideLabels=475569&currStreakNum=0f172a&sideNums=0f172a&dates=64748b&stroke=e2e8f0&border_radius=8" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=longshen111111&background=0b1120&border=1e293b&ring=38bdf8&fire=818cf8&currStreakLabel=38bdf8&sideLabels=94a3b8&currStreakNum=f8fafc&sideNums=e2e8f0&dates=64748b&stroke=1e293b&border_radius=12" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=longshen111111&background=ffffff&border=e2e8f0&ring=0284c7&fire=4f46e5&currStreakLabel=0284c7&sideLabels=475569&currStreakNum=0f172a&sideNums=1e293b&dates=64748b&stroke=e2e8f0&border_radius=12" />
+    <img alt="GitHub Streak Stats" src="https://streak-stats.demolab.com/?user=longshen111111&background=ffffff&border=e2e8f0&ring=0284c7&fire=4f46e5&currStreakLabel=0284c7&sideLabels=475569&currStreakNum=0f172a&sideNums=1e293b&dates=64748b&stroke=e2e8f0&border_radius=12" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/longshen111111/longshen111111/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/longshen111111/longshen111111/output/github-snake.svg" />
+    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/longshen111111/longshen111111/output/github-snake.svg" width="100%" />
   </picture>
 </p>
